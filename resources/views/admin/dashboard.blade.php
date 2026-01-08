@@ -1,0 +1,11 @@
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="text-xl font-semibold">
+            Dashboard Admin
+        </h2>
+    </x-slot>
+
+    <div class="p-6">
+        Selamat datang Admin
+    </div>
+</x-app-layout>
